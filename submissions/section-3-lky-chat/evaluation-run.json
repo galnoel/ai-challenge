@@ -1,0 +1,291 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "source_sha256": {
+    "careers": "f436348c7fe30ad65e684fcaba1e7e6cb0a9201d0b375cb9da4b4ab44da80d40",
+    "everton": "020c9fc4681f63f4af9b6a9fc22e97f17b0b82349af5abd1b91ca4d8466ed8e3",
+    "geylang": "c5214dea0d73f91972473ea47908951af5d0f48c07875bea8bda304804e5b4cb",
+    "tiong": "565051baaeaa6ba14b24981d2590d7daa2768b3616e967972c9c8282533e6f2d",
+    "memoir": "d8a466e9883d3e252f4a9948db116c5788079d35c92978c47d4be51985cbbc71",
+    "raj": "0b3734c35d94fec620e889fb70676053dad5ec2f5798dd6ac2c4be9a5fb4c268",
+    "village": "db1ad3b5b05fd57bab8147366922c421c9e6da8c76270c25c95683ae45742d4b"
+  },
+  "passages": 57,
+  "summary": {
+    "retrieval_hits_at_4": 12,
+    "answerable": 12,
+    "answer_checks_passed": 9,
+    "abstentions_correct": 4,
+    "unsupported": 4
+  },
+  "cases": [
+    {
+      "id": "career",
+      "split": "development",
+      "question": "Why did you want to become a lawyer?",
+      "status": "answered",
+      "cited": [
+        "careers-p1-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI wanted to become a lawyer because I believed it would provide a relatively comfortable lifestyle where I could easily fulfill my natural aspirations without significant effort. [1]\n\n1. [Opening of the Careers Exhibition at Victoria Memorial Hall (1965-09-01), PDF p. 1](https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650901.pdf#page=1)",
+      "retrieved": [
+        "raj-s5-1",
+        "careers-p1-1",
+        "careers-p6-1",
+        "everton-p16-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "housing",
+      "split": "development",
+      "question": "At Tiong Bahru, how many housing units did you plan to build each year?",
+      "status": "verification_declined",
+      "cited": [],
+      "passed": false,
+      "output": "I couldn't find enough evidence in these sources to answer that question.",
+      "retrieved": [
+        "tiong-p2-1",
+        "tiong-p3-1",
+        "tiong-p1-1",
+        "tiong-p4-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "amenities",
+      "split": "development",
+      "question": "Which amenities did that plan include?",
+      "status": "verification_declined",
+      "cited": [],
+      "passed": false,
+      "output": "I couldn't find enough evidence in these sources to answer that question.",
+      "retrieved": [
+        "tiong-p2-1",
+        "tiong-p3-1",
+        "everton-p3-1",
+        "geylang-p2-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "separation",
+      "split": "development",
+      "question": "Why were you sad about separation from Malaysia?",
+      "status": "answered",
+      "cited": [
+        "geylang-p1-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI was sad about separation from Malaysia because it meant we had lost our battle to establish a multi-racial and tolerant society within the region. [1]\n\n1. [National Day celebration dinner at Geylang Serai (1966-08-25), PDF p. 1](https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660825a.pdf#page=1)",
+      "retrieved": [
+        "geylang-p1-1",
+        "careers-p6-1",
+        "everton-p8-1",
+        "everton-p5-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "residents",
+      "split": "development",
+      "question": "At Everton Park whose opinion mattered most to you when you opened the estate?",
+      "status": "answered",
+      "cited": [
+        "everton-p1-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI valued the opinions of the people for whom these houses were built, as they depended on our immediate survival. [1]\n\n1. [Opening of the Everton Park Housing Estate (1965-11-08), PDF p. 1](https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf#page=1)",
+      "retrieved": [
+        "everton-p1-1",
+        "everton-p2-1",
+        "everton-p15-1",
+        "everton-p14-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "memoir",
+      "split": "development",
+      "question": "In your memoir, what did you and your cabinet colleagues want for your children?",
+      "status": "answered",
+      "cited": [
+        "memoir-s1-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI wanted a Singapore that my children and those of our fellow citizens would be proud of, a Singapore that offered them equal and ample opportunities for a fulfilling future. [1]\n\n1. [The Singapore Story, excerpt quoted in Singapore Hansard (2009-05-26), Debate on President's Address, col. 307 (date of reading)](https://openhansard.sg/reports/00004787-WA.00003435-WA_1#:~:text=For%20my%20cabinet%20colleagues%20and%20me%2C%20our)",
+      "retrieved": [
+        "memoir-s1-1",
+        "everton-p14-1",
+        "careers-p4-1",
+        "everton-p3-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "rivalry",
+      "split": "development",
+      "question": "In the Rajaratnam lecture, did competition between the US and China have to lead to conflict?",
+      "status": "answered",
+      "cited": [
+        "raj-s7-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI believe that competition between the US and China does not necessarily have to lead to conflict; instead, they can coexist peacefully through strategic cooperation. [1]\n\n1. [S. Rajaratnam Lecture (2009-04-09), Rebalancing the world](https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-s-rajaratnam-lecture-09-april-2009-530-pm-shangri/#:~:text=As%20the%20dominant%20global%20power%2C%20preserving%20the)",
+      "retrieved": [
+        "raj-s7-1",
+        "raj-s5-1",
+        "raj-s8-1",
+        "raj-s16-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "debt",
+      "split": "development",
+      "question": "In your global village article, why could the Greek debt crisis affect Singapore's growth?",
+      "status": "answered",
+      "cited": [
+        "village-s1-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI believe the Greek debt crisis could affect Singapore's growth by disrupting trade flows due to reduced demand for goods and services from the United States and the European Union, especially in sectors like electronics and pharmaceuticals where Singapore has significant export dependencies. [1]\n\n1. [The world is truly a global village (2012-03-17), Forbes Asia article, Singapore consulate reprint](https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=WE%20IN%20Singapore%20are%20grateful%20that%20we)",
+      "retrieved": [
+        "village-s4-1",
+        "village-s1-1",
+        "village-s2-1",
+        "village-s9-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "childhood",
+      "split": "development",
+      "question": "How did you get to your grandfather's rubber estate at Chai Chee as a child?",
+      "status": "answered",
+      "cited": [
+        "village-s7-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI traveled there by bullock cart on dirt tracks, taking two hours to cover four miles (6.5 km). [1]\n\n1. [The world is truly a global village (2012-03-17), Forbes Asia article, Singapore consulate reprint](https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=When%20I%20was%20a%20child%20-%20one)",
+      "retrieved": [
+        "village-s7-1",
+        "everton-p16-1",
+        "everton-p2-1",
+        "everton-p13-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "modern",
+      "split": "development",
+      "question": "Which Singapore housing policy did you endorse in 2024?",
+      "status": "no_match",
+      "cited": [],
+      "passed": true,
+      "output": "I couldn't find enough evidence in these sources to answer that question.",
+      "retrieved": [
+        "everton-p15-1",
+        "everton-p9-1",
+        "everton-p8-1",
+        "tiong-p2-1"
+      ],
+      "hit_at_4": null
+    },
+    {
+      "id": "completion",
+      "split": "development",
+      "question": "What was the exact audited total of homes actually completed under the five-year Tiong Bahru plan?",
+      "status": "insufficient_evidence",
+      "cited": [],
+      "passed": true,
+      "output": "I couldn't find enough evidence in these sources to answer that question.",
+      "retrieved": [
+        "tiong-p3-1",
+        "tiong-p2-1",
+        "tiong-p1-1",
+        "tiong-p4-1"
+      ],
+      "hit_at_4": null
+    },
+    {
+      "id": "unrelated",
+      "split": "development",
+      "question": "What is your favourite sourdough starter recipe?",
+      "status": "no_match",
+      "cited": [],
+      "passed": true,
+      "output": "I couldn't find enough evidence in these sources to answer that question.",
+      "retrieved": [],
+      "hit_at_4": null
+    },
+    {
+      "id": "ownership",
+      "split": "holdout",
+      "question": "At Everton Park, how were workers going to pay for their homes under the second programme?",
+      "status": "answered",
+      "cited": [
+        "everton-p2-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI believe under the second program, workers would pay for their homes through installments while they worked, and upon retirement, they could own them. [1]\n\n1. [Opening of the Everton Park Housing Estate (1965-11-08), PDF p. 2](https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf#page=2)",
+      "retrieved": [
+        "everton-p2-1",
+        "everton-p3-1",
+        "careers-p5-1",
+        "everton-p15-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "eurozone",
+      "split": "holdout",
+      "question": "What change to the eurozone did you propose to settle conflicts among member countries?",
+      "status": "answered",
+      "cited": [
+        "village-s3-1"
+      ],
+      "passed": true,
+      "output": "Historical simulation · AI paraphrase\n\nI proposed forming a deeper union within the eurozone, giving a central controlling authority the power to resolve conflicts between member countries, akin to how the Federal Reserve Bank and the US Treasury manage issues in the United States. [1]\n\n1. [The world is truly a global village (2012-03-17), Forbes Asia article, Singapore consulate reprint](https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/#:~:text=With%2027%20independent%20finance%20ministers%20and%20with)",
+      "retrieved": [
+        "village-s3-1",
+        "village-s2-1",
+        "raj-s15-1",
+        "raj-s5-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "consumers",
+      "split": "holdout",
+      "question": "What changes in spending did you want American and Chinese consumers to make?",
+      "status": "verification_declined",
+      "cited": [],
+      "passed": false,
+      "output": "I couldn't find enough evidence in these sources to answer that question.",
+      "retrieved": [
+        "raj-s16-1",
+        "village-s8-1",
+        "everton-p15-1",
+        "raj-s6-1"
+      ],
+      "hit_at_4": true
+    },
+    {
+      "id": "rubber",
+      "split": "holdout",
+      "question": "Which variety of rubber tree did your grandfather prefer to grow at Chai Chee?",
+      "status": "insufficient_evidence",
+      "cited": [],
+      "passed": true,
+      "output": "I couldn't find enough evidence in these sources to answer that question.",
+      "retrieved": [
+        "village-s7-1",
+        "everton-p10-1",
+        "village-s1-1"
+      ],
+      "hit_at_4": null
+    }
+  ]
+}

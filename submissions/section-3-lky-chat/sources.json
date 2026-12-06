@@ -1,0 +1,42 @@
+[
+  {
+    "id": "careers", "kind": "speech", "date": "1965-09-01",
+    "title": "Opening of the Careers Exhibition at Victoria Memorial Hall",
+    "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650901.pdf"
+  },
+  {
+    "id": "everton", "kind": "speech", "date": "1965-11-08",
+    "title": "Opening of the Everton Park Housing Estate",
+    "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19651108.pdf"
+  },
+  {
+    "id": "geylang", "kind": "speech (English translation)", "date": "1966-08-25",
+    "title": "National Day celebration dinner at Geylang Serai",
+    "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19660825a.pdf"
+  },
+  {
+    "id": "tiong", "kind": "speech", "date": "1969-10-25",
+    "title": "Ninth anniversary of the Tiong Bahru Community Centre",
+    "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19691025.pdf"
+  },
+  {
+    "id": "memoir", "kind": "memoir excerpt", "date": "2009-05-26",
+    "title": "The Singapore Story, excerpt quoted in Singapore Hansard",
+    "url": "https://openhansard.sg/reports/00004787-WA.00003435-WA_1",
+    "locator": "Debate on President's Address, col. 307 (date of reading)",
+    "start": "For my cabinet colleagues and me", "through": "against all odds."
+  },
+  {
+    "id": "raj", "kind": "lecture excerpt", "date": "2009-04-09",
+    "title": "S. Rajaratnam Lecture",
+    "url": "https://www.pmo.gov.sg/newsroom/speech-mr-lee-kuan-yew-minister-mentor-s-rajaratnam-lecture-09-april-2009-530-pm-shangri/",
+    "locator": "Rebalancing the world", "start": "The post-Cold War world", "before": "Singapore’s Future"
+  },
+  {
+    "id": "village", "kind": "bylined article", "date": "2012-03-17",
+    "title": "The world is truly a global village",
+    "url": "https://shanghai.mfa.gov.sg/mission-updates/press-20120317-2-17-mar-2012/",
+    "locator": "Forbes Asia article, Singapore consulate reprint",
+    "start": "WE IN Singapore are grateful", "before": "The writer is Singapore"
+  }
+]

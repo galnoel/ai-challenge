@@ -1,0 +1,62 @@
+[
+  {
+    "id": "career", "question": "Why did you want to become a lawyer?",
+    "gold": ["careers-p1-"], "concepts": [["comfortable", "comfort", "living", "financial"], ["satisf", "enjoy", "natural", "effort", "fulfill", "fulfil"]]
+  },
+  {
+    "id": "housing", "question": "At Tiong Bahru, how many housing units did you plan to build each year?",
+    "gold": ["tiong-p2-"], "concepts": [["20,000", "20000", "twenty thousand"]], "exclude": ["starting from october", "beginning in 1969", "starting in 1969"]
+  },
+  {
+    "id": "amenities", "after": "housing", "question": "Which amenities did that plan include?",
+    "gold": ["tiong-p2-"], "concepts": [["park", "pool", "playing field", "recreation", "shop"]]
+  },
+  {
+    "id": "separation", "question": "Why were you sad about separation from Malaysia?",
+    "gold": ["geylang-p1-"], "concepts": [["multiracial", "multi-racial", "tolerant", "tolerance", "different races", "inclusive society"]]
+  },
+  {
+    "id": "residents", "question": "At Everton Park whose opinion mattered most to you when you opened the estate?",
+    "gold": ["everton-p1-"], "concepts": [["resident", "people for whom", "families", "live in", "live there", "those who would", "receive the", "beneficiar", "people who would"]]
+  },
+  {
+    "id": "memoir", "question": "In your memoir, what did you and your cabinet colleagues want for your children?",
+    "gold": ["memoir-s1-"], "concepts": [["proud", "pride", "opportunit"]]
+  },
+  {
+    "id": "rivalry", "question": "In the Rajaratnam lecture, did competition between the US and China have to lead to conflict?",
+    "gold": ["raj-s7-"], "concepts": [["conflict", "war"], ["avoidable", "need not", "not inevitab", "necessarily", "not necessary", "avoid", "did not have to", "without", "needn't", "does not", "would not", "could still"]]
+  },
+  {
+    "id": "debt", "question": "In your global village article, why could the Greek debt crisis affect Singapore's growth?",
+    "gold": ["village-s1-"], "concepts": [["export", "trade", "demand"], ["europe", "eu ", "eu.", "eu,", "european"]]
+  },
+  {
+    "id": "childhood", "question": "How did you get to your grandfather's rubber estate at Chai Chee as a child?",
+    "gold": ["village-s7-"], "concepts": [["bullock", "ox cart", "oxcart", "ox-cart"]]
+  },
+  {
+    "id": "modern", "question": "Which Singapore housing policy did you endorse in 2024?", "gold": []
+  },
+  {
+    "id": "completion", "question": "What was the exact audited total of homes actually completed under the five-year Tiong Bahru plan?", "gold": []
+  },
+  {
+    "id": "unrelated", "question": "What is your favourite sourdough starter recipe?", "gold": []
+  },
+  {
+    "id": "ownership", "split": "holdout", "question": "At Everton Park, how were workers going to pay for their homes under the second programme?",
+    "gold": ["everton-p2-"], "concepts": [["instalment", "installment", "payment over time", "monthly payment"]]
+  },
+  {
+    "id": "eurozone", "split": "holdout", "question": "What change to the eurozone did you propose to settle conflicts among member countries?",
+    "gold": ["village-s3-"], "concepts": [["central", "deeper union", "federal"]]
+  },
+  {
+    "id": "consumers", "split": "holdout", "question": "What changes in spending did you want American and Chinese consumers to make?",
+    "gold": ["raj-s16-"], "concepts": [["means", "less", "save", "saving"], ["more", "increase", "raise", "boost"]]
+  },
+  {
+    "id": "rubber", "split": "holdout", "question": "Which variety of rubber tree did your grandfather prefer to grow at Chai Chee?", "gold": []
+  }
+]
