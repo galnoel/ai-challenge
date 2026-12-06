@@ -1,0 +1,6 @@
+docs-archived/
+.env
+.env.*
+!.env.example
+*.pem
+*.key

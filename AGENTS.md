@@ -56,10 +56,20 @@ Build a chatbot trained on Lee Kuan Yew's speeches, memoirs and articles. Users 
 
 The evaluator uses this section to assess the applicant's implementation skills. Describe what was actually implemented so the evaluator can assess the work beyond the choice and assembly of tools.
 
+### Section 3 form fields
+
+- Lee Kuan Yew Chatbot Implementation *
+  - Provide demo links, chat examples, or detailed description of your LKY chatbot implementation...
+- Repository/Workflow Links
+  - https://github.com/your-lky-chatbot — public
+- Technical Approach & Implementation Notes
+  - Describe your RAG implementation, evaluation methods, data sources, model choices, and technical architecture...
+
 ## Working in this folder
 
 - `practice/` contains earlier exercises, fictional demo data and experiments.
 - `submissions/section-2-weekly-ig/` contains the final workflow, reproducible example and form materials. Its README is the entry point.
+- `submissions/section-3-lky-chat/` contains the Lee Kuan Yew chatbot submission.
 - Write each submission project's README in the applicant's first-person voice for the evaluator. Explain what I built, why I made specific choices, what I verified and how a reader can reproduce the result. Keep advice addressed to me, including form-filling instructions, in a separate file with a descriptive name such as `APPLICANT-SUBMISSION-GUIDE.md`.
 - Write code comments in the applicant's voice, as a developer maintaining the project. Use comments to explain technical details such as a non-obvious constraint or the reason for an implementation choice. Keep AI-to-applicant explanations, coaching and handoff notes out of source code. Put them in chat or a clearly named applicant guide.
 - Write the posts in natural Bahasa Indonesia for Rumah123 readers. Keep technical documentation and prompt rationale in English. Record where editorial choices came from and distinguish them from assignment requirements.
