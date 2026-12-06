@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+task3-transcript-chat/data/
+task2-instagram/output/digest-*
+!task2-instagram/output/*-demo.md
+!task2-instagram/output/*-demo.csv

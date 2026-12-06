@@ -1,0 +1,42 @@
+[
+  {
+    "id": "S1",
+    "hook": "Rumah inden masuk KPR kelas menengah?",
+    "facts": [
+      {
+        "sentence": "Pengembang mengusulkan agar rumah yang masih dibangun bisa dibeli lewat KPR kelas menengah.",
+        "quote": "Pemerintah masih merumuskan KPR bagi kelas menengah. Pengembang mengusulkan penjualan rumah yang belum selesai dibangun melalui skema itu."
+      },
+      {
+        "sentence": "Pemerintah masih menyusun skemanya.",
+        "quote": "Pemerintah masih merumuskan KPR bagi kelas menengah."
+      }
+    ],
+    "tip": "Kalau kamu sedang melirik rumah inden di Rumah123, minta pengembang menunjukkan proyek yang sudah diserahterimakan. Coba tanya penghuninya apakah mereka menerima kunci sesuai jadwal. 🔑",
+    "question": "Kalau bisa ngobrol langsung dengan penghuni lama, apa yang paling ingin kamu tanyakan?",
+    "hashtags": [
+      "#Rumah123",
+      "#RumahInden",
+      "#KPR",
+      "#RumahPertama"
+    ]
+  },
+  {
+    "id": "S2",
+    "hook": "Dari calon rumah, berapa lama ke gerbang sekolah?",
+    "facts": [
+      {
+        "sentence": "Pengamat properti Steve Sudijanto menyarankan calon pembeli ikut menimbang akses ke sekolah, angkutan umum, tempat belanja, dan layanan kesehatan saat memilih lokasi rumah.",
+        "quote": "Pengamat properti Steve Sudijanto mengajak calon pembeli rumah mempertimbangkan kemudahan mencapai transportasi, sekolah, tempat belanja dan layanan kesehatan ketika menilai lokasi hunian."
+      }
+    ],
+    "tip": "Coba berangkat dari depan rumah incaranmu pada jam kamu biasa mengantar anak. Hitung sampai tiba di gerbang sekolah, termasuk waktu menunggu untuk menyeberang. 🎒",
+    "question": "Selain rute ke sekolah, perjalanan mana yang ingin kamu coba dulu sebelum memilih rumah?",
+    "hashtags": [
+      "#Rumah123",
+      "#SurveiRumah",
+      "#LokasiRumah",
+      "#RumahPertama"
+    ]
+  }
+]

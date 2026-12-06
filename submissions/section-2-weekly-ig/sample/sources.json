@@ -1,0 +1,33 @@
+{
+  "asOf": "2026-12-06T09:00:00+07:00",
+  "capture": "Short editorial notes paraphrased from the linked article pages for this edition. Publication timestamps are the publishers’ WIB timestamps. The live workflow reads RSS titles and snippets.",
+  "articles": [
+    {
+      "source": "detikProperti",
+      "article": {
+        "title": "Pengembang Usul Jual Rumah Inden buat KPR Kelas Menengah, Bisa Saja Asal...",
+        "isoDate": "2026-12-04T10:15:00+07:00",
+        "link": "https://www.detik.com/properti/berita/d-8782447/pengembang-usul-jual-rumah-inden-buat-kpr-kelas-menengah-bisa-saja-asal",
+        "contentSnippet": "Pemerintah masih merumuskan KPR bagi kelas menengah. Pengembang mengusulkan penjualan rumah yang belum selesai dibangun melalui skema itu. Ketua HUD Institute Zulfi Syarif Koto menyarankan adanya lembaga penjamin untuk melindungi pembeli. Peneliti Knight Frank Indonesia Syarifah Syaukat menyarankan pembeli memeriksa proyek yang pernah dikerjakan pengembang."
+      }
+    },
+    {
+      "source": "detikProperti",
+      "article": {
+        "title": "Beli Rumah Bukan Cuma Soal Harga, Ini Pertimbangan yang Makin Penting",
+        "isoDate": "2026-12-04T14:45:00+07:00",
+        "link": "https://www.detik.com/properti/berita/d-8782872/beli-rumah-bukan-cuma-soal-harga-ini-pertimbangan-yang-makin-penting",
+        "contentSnippet": "Pengamat properti Steve Sudijanto mengajak calon pembeli rumah mempertimbangkan kemudahan mencapai transportasi, sekolah, tempat belanja dan layanan kesehatan ketika menilai lokasi hunian."
+      }
+    },
+    {
+      "source": "detikProperti",
+      "article": {
+        "title": "Uptown Park Tawarkan Hunian Sehat dan Modern di Kawasan CBD Sentul",
+        "isoDate": "2026-12-04T13:00:00+07:00",
+        "link": "https://www.detik.com/properti/berita/d-8782774/uptown-park-tawarkan-hunian-sehat-dan-modern-di-kawasan-cbd-sentul",
+        "contentSnippet": "Sentul City memperkenalkan klaster hunian Uptown Park di Sentul dan mempromosikan desain serta fasilitas proyek tersebut."
+      }
+    }
+  ]
+}

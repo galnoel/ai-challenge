@@ -1,0 +1,23 @@
+[
+  {
+    "id": "S1",
+    "accept": true,
+    "reason": "Diskusi menyebut status usulan dan menyertakan langkah yang bisa dilakukan calon pembeli sebelum memilih proyek.",
+    "angle": "Bedakan usulan KPR inden dari program yang sudah berjalan, lalu ajak pembaca mengecek rekam jejak pengembang.",
+    "audience": "Calon pembeli rumah pertama yang mempertimbangkan rumah inden"
+  },
+  {
+    "id": "S2",
+    "accept": true,
+    "reason": "Pendapat pengamat dapat diterjemahkan menjadi uji rute sederhana saat membandingkan dua hunian.",
+    "angle": "Uji satu perjalanan yang paling sering dilakukan keluarga, misalnya dari calon rumah ke sekolah pada jam berangkat.",
+    "audience": "Keluarga yang membandingkan lokasi rumah"
+  },
+  {
+    "id": "S3",
+    "accept": false,
+    "reason": "Ringkasan menjelaskan promosi satu klaster tanpa bukti pembanding atau informasi baru yang bisa dipakai pembaca untuk menilai sebuah hunian.",
+    "angle": "",
+    "audience": ""
+  }
+]
